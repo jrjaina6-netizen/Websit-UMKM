@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nusantara Craft – Batik & Kerajinan Lokal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Nusantara<em>Craft</em></span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#proses">Proses</a></li>
+          <li><a href="#testimoni">Testimoni</a></li>
+          <li><a href="#kontak" class="nav-cta">Hubungi Kami</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-batik-bg">
+        <svg
+          class="batik-svg"
+          viewBox="0 0 800 800"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <!-- Batik pattern: diagonal flowers & parang-style lines -->
+          <defs>
+            <pattern
+              id="batikPattern"
+              x="0"
+              y="0"
+              width="120"
+              height="120"
+              patternUnits="userSpaceOnUse"
+            >
+              <!-- Diagonal line -->
+              <line
+                x1="0"
+                y1="120"
+                x2="120"
+                y2="0"
+                stroke="#C9A84C"
+                stroke-width="1"
+                opacity="0.4"
+              />
+              <line
+                x1="-30"
+                y1="120"
+                x2="90"
+                y2="0"
+                stroke="#C9A84C"
+                stroke-width="0.5"
+                opacity="0.2"
+              />
+              <line
+                x1="30"
+                y1="120"
+                x2="150"
+                y2="0"
+                stroke="#C9A84C"
+                stroke-width="0.5"
+                opacity="0.2"
+              />
+              <!-- Flower center -->
+              <circle cx="60" cy="60" r="3" fill="#C9A84C" opacity="0.6" />
+              <!-- Petals -->
+              <ellipse
+                cx="60"
+                cy="48"
+                rx="3"
+                ry="7"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="1"
+                opacity="0.5"
+              />
+              <ellipse
+                cx="60"
+                cy="72"
+                rx="3"
+                ry="7"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="1"
+                opacity="0.5"
+              />
+              <ellipse
+                cx="48"
+                cy="60"
+                rx="7"
+                ry="3"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="1"
+                opacity="0.5"
+              />
+              <ellipse
+                cx="72"
+                cy="60"
+                rx="7"
+                ry="3"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="1"
+                opacity="0.5"
+              />
+              <!-- Diagonal petals -->
+              <ellipse
+                cx="51"
+                cy="51"
+                rx="3"
+                ry="7"
+                transform="rotate(45 51 51)"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="0.8"
+                opacity="0.35"
+              />
+              <ellipse
+                cx="69"
+                cy="69"
+                rx="3"
+                ry="7"
+                transform="rotate(45 69 69)"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="0.8"
+                opacity="0.35"
+              />
+              <ellipse
+                cx="69"
+                cy="51"
+                rx="3"
+                ry="7"
+                transform="rotate(-45 69 51)"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="0.8"
+                opacity="0.35"
+              />
+              <ellipse
+                cx="51"
+                cy="69"
+                rx="3"
+                ry="7"
+                transform="rotate(-45 51 69)"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="0.8"
+                opacity="0.35"
+              />
+              <!-- Small dots -->
+              <circle cx="20" cy="20" r="1.5" fill="#C9A84C" opacity="0.3" />
+              <circle cx="100" cy="20" r="1.5" fill="#C9A84C" opacity="0.3" />
+              <circle cx="20" cy="100" r="1.5" fill="#C9A84C" opacity="0.3" />
+              <circle cx="100" cy="100" r="1.5" fill="#C9A84C" opacity="0.3" />
+            </pattern>
+          </defs>
+          <rect width="800" height="800" fill="url(#batikPattern)" />
+        </svg>
+      </div>
+      <div class="hero-content">
+        <span class="hero-eyebrow">Kerajinan Tangan Asli Indonesia</span>
+        <h1 class="hero-title">
+          Warisan Budaya<br />
+          <em>dalam Setiap Helai</em>
+        </h1>
+        <p class="hero-subtitle">
+          Batik tulis & kerajinan lokal pilihan, dibuat langsung oleh pengrajin
+          berpengalaman dari Jawa Tengah. Setiap produk membawa cerita dan
+          makna.
+        </p>
+        <div class="hero-actions">
+          <a href="#produk" class="btn btn-primary">Lihat Koleksi</a>
+          <a href="#proses" class="btn btn-ghost">Cara Kami Berkarya</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num" data-target="500">0</span
+            ><span class="stat-suffix">+</span>
+            <span class="stat-label">Produk Tersedia</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="12">0</span
+            ><span class="stat-suffix"> thn</span>
+            <span class="stat-label">Pengalaman</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="2800">0</span
+            ><span class="stat-suffix">+</span>
+            <span class="stat-label">Pelanggan Puas</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image-frame">
+          <div class="hero-img-placeholder">
+            <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="400" rx="12" fill="#3D2314" />
+              <text
+                x="50%"
+                y="44%"
+                text-anchor="middle"
+                fill="#C9A84C"
+                font-size="48"
+                font-family="serif"
+              >
+                🏮
+              </text>
+              <text
+                x="50%"
+                y="60%"
+                text-anchor="middle"
+                fill="#C9A84C"
+                font-size="14"
+                font-family="Inter, sans-serif"
+                font-weight="300"
+                letter-spacing="2"
+              >
+                BATIK TULIS
+              </text>
+              <text
+                x="50%"
+                y="68%"
+                text-anchor="middle"
+                fill="#F5ECD7"
+                font-size="11"
+                font-family="Inter, sans-serif"
+                opacity="0.6"
+              >
+                Koleksi Premium
+              </text>
+            </svg>
+          </div>
+          <div class="floating-badge"><span>✦</span> Produk Unggulan</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="tentang" id="tentang">
+      <div class="container">
+        <div class="tentang-grid">
+          <div class="tentang-visual">
+            <div class="tentang-img-stack">
+              <div class="timg timg-back">
+                <svg viewBox="0 0 260 320" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="320" rx="8" fill="#5C7A3E" />
+                  <text
+                    x="50%"
+                    y="50%"
+                    text-anchor="middle"
+                    dominant-baseline="middle"
+                    fill="#F5ECD7"
+                    font-size="60"
+                  >
+                    🪡
+                  </text>
+                </svg>
+              </div>
+              <div class="timg timg-front">
+                <svg viewBox="0 0 260 320" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="260" height="320" rx="8" fill="#C9A84C" />
+                  <text
+                    x="50%"
+                    y="50%"
+                    text-anchor="middle"
+                    dominant-baseline="middle"
+                    fill="#3D2314"
+                    font-size="60"
+                  >
+                    🎨
+                  </text>
+                </svg>
+              </div>
+            </div>
+            <div class="tentang-quote-card">
+              <p>"Setiap titik canting adalah doa dari tangan kami."</p>
+              <span>— Bu Sari, Pengrajin Utama</span>
+            </div>
+          </div>
+          <div class="tentang-text">
+            <span class="section-eyebrow">Tentang Kami</span>
+            <h2 class="section-title">
+              Lebih dari Sekadar<br /><em>Kain dan Kerajinan</em>
+            </h2>
+            <p>
+              Nusantara Craft berdiri sejak 2012, berkomitmen menjaga warisan
+              budaya batik dan kerajinan tangan Indonesia tetap hidup di tengah
+              modernisasi. Kami bekerja langsung bersama pengrajin lokal dari
+              Pekalongan, Solo, dan Yogyakarta.
+            </p>
+            <p>
+              Setiap produk kami dikerjakan secara manual — dari proses
+              mencanting, mewarnai, hingga pengemasan — dengan mempertahankan
+              teknik tradisional yang telah diwariskan turun-temurun.
+            </p>
+            <ul class="tentang-list">
+              <li>
+                <span class="check">✦</span> 100% buatan tangan pengrajin lokal
+              </li>
+              <li>
+                <span class="check">✦</span> Bahan baku ramah lingkungan &
+                berkelanjutan
+              </li>
+              <li>
+                <span class="check">✦</span> Pengiriman ke seluruh Indonesia &
+                internasional
+              </li>
+              <li>
+                <span class="check">✦</span> Sertifikat keaslian untuk setiap
+                produk
+              </li>
+            </ul>
+            <a href="#kontak" class="btn btn-primary">Kenali Lebih Lanjut</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUK -->
+    <section class="produk" id="produk">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Koleksi Kami</span>
+          <h2 class="section-title">Pilihan Produk <em>Terbaik</em></h2>
+          <p class="section-desc">
+            Dari batik tulis hingga kerajinan rotan, temukan produk autentik
+            dengan kualitas premium.
+          </p>
+        </div>
+
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-btn active" data-cat="semua">Semua</button>
+          <button class="filter-btn" data-cat="batik">Batik</button>
+          <button class="filter-btn" data-cat="kerajinan">Kerajinan</button>
+          <button class="filter-btn" data-cat="aksesori">Aksesori</button>
+        </div>
+
+        <div class="produk-grid" id="produkGrid">
+          <!-- Cards injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PROSES -->
+    <section class="proses" id="proses">
+      <div class="container">
+        <div class="section-header light">
+          <span class="section-eyebrow">Cara Kami Berkarya</span>
+          <h2 class="section-title">Dari Tangan ke <em>Hati Anda</em></h2>
+        </div>
+        <div class="proses-steps">
+          <div class="proses-step reveal">
+            <div class="step-icon">🌿</div>
+            <div class="step-content">
+              <h3>Pemilihan Bahan</h3>
+              <p>
+                Kami memilih kain mori berkualitas tinggi dan bahan alami
+                pilihan yang aman untuk kulit dan ramah lingkungan.
+              </p>
+            </div>
+          </div>
+          <div class="proses-connector"></div>
+          <div class="proses-step reveal">
+            <div class="step-icon">🖌️</div>
+            <div class="step-content">
+              <h3>Proses Mencanting</h3>
+              <p>
+                Pengrajin kami menggambar motif dengan canting secara manual,
+                membutuhkan ketelitian dan jam terbang tinggi.
+              </p>
+            </div>
+          </div>
+          <div class="proses-connector"></div>
+          <div class="proses-step reveal">
+            <div class="step-icon">🎨</div>
+            <div class="step-content">
+              <h3>Pewarnaan Alami</h3>
+              <p>
+                Warna diambil dari sumber alami seperti indigo, kunyit, dan soga
+                untuk menghasilkan warna yang kaya dan tahan lama.
+              </p>
+            </div>
+          </div>
+          <div class="proses-connector"></div>
+          <div class="proses-step reveal">
+            <div class="step-icon">📦</div>
+            <div class="step-content">
+              <h3>Pengemasan Premium</h3>
+              <p>
+                Setiap produk dikemas dengan hati-hati menggunakan bahan daur
+                ulang, lengkap dengan sertifikat keaslian.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="testimoni" id="testimoni">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Apa Kata Mereka</span>
+          <h2 class="section-title">Pelanggan <em>Berbicara</em></h2>
+        </div>
+        <div class="testi-slider" id="testiSlider">
+          <div class="testi-track" id="testiTrack">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+        <div class="testi-dots" id="testiDots"></div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <div class="cta-batik-bg" aria-hidden="true">
+        <svg viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern
+              id="ctaBatik"
+              x="0"
+              y="0"
+              width="80"
+              height="80"
+              patternUnits="userSpaceOnUse"
+            >
+              <circle cx="40" cy="40" r="2" fill="#C9A84C" opacity="0.3" />
+              <line
+                x1="0"
+                y1="80"
+                x2="80"
+                y2="0"
+                stroke="#C9A84C"
+                stroke-width="0.5"
+                opacity="0.2"
+              />
+              <ellipse
+                cx="40"
+                cy="30"
+                rx="2"
+                ry="8"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="0.8"
+                opacity="0.3"
+              />
+              <ellipse
+                cx="40"
+                cy="50"
+                rx="2"
+                ry="8"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="0.8"
+                opacity="0.3"
+              />
+              <ellipse
+                cx="30"
+                cy="40"
+                rx="8"
+                ry="2"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="0.8"
+                opacity="0.3"
+              />
+              <ellipse
+                cx="50"
+                cy="40"
+                rx="8"
+                ry="2"
+                fill="none"
+                stroke="#C9A84C"
+                stroke-width="0.8"
+                opacity="0.3"
+              />
+            </pattern>
+          </defs>
+          <rect width="1200" height="300" fill="url(#ctaBatik)" />
+        </svg>
+      </div>
+      <div class="container cta-content">
+        <h2>
+          Pesan Sekarang &amp; Dapatkan<br /><em>Gratis Ongkos Kirim!</em>
+        </h2>
+        <p>
+          Berlaku untuk pembelian pertama Anda dengan minimum order Rp 200.000
+        </p>
+        <a href="#kontak" class="btn btn-light">Mulai Berbelanja</a>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="kontak" id="kontak">
+      <div class="container">
+        <div class="kontak-grid">
+          <div class="kontak-info">
+            <span class="section-eyebrow">Hubungi Kami</span>
+            <h2 class="section-title">Kami Siap <em>Membantu</em></h2>
+            <p>
+              Punya pertanyaan tentang produk, pemesanan, atau kerja sama?
+              Jangan ragu menghubungi kami.
+            </p>
+            <div class="kontak-items">
+              <div class="kontak-item">
+                <span class="k-icon">📍</span>
+                <div>
+                  <strong>Alamat</strong>
+                  <p>Jl. Batik Raya No. 17, Pekalongan, Jawa Tengah 51111</p>
+                </div>
+              </div>
+              <div class="kontak-item">
+                <span class="k-icon">📞</span>
+                <div>
+                  <strong>Telepon / WhatsApp</strong>
+                  <p>+62 812-3456-7890</p>
+                </div>
+              </div>
+              <div class="kontak-item">
+                <span class="k-icon">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <p>halo@nusantaracraft.id</p>
+                </div>
+              </div>
+              <div class="kontak-item">
+                <span class="k-icon">🕐</span>
+                <div>
+                  <strong>Jam Operasional</strong>
+                  <p>Senin – Sabtu, 08.00 – 17.00 WIB</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="kontak-form-wrap">
+            <form class="kontak-form" id="kontakForm" novalidate>
+              <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input
+                  type="text"
+                  id="nama"
+                  placeholder="Masukkan nama Anda"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="email@anda.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="pesan">Pesan</label>
+                <textarea
+                  id="pesan"
+                  rows="5"
+                  placeholder="Tuliskan pesan atau pertanyaan Anda..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                Kirim Pesan ✦
+              </button>
+              <div class="form-success" id="formSuccess">
+                ✅ Pesan terkirim! Kami akan segera menghubungi Anda.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Nusantara<em>Craft</em></span>
+          <p>Melestarikan budaya,<br />satu karya dalam satu waktu.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#produk">Koleksi Produk</a></li>
+            <li><a href="#proses">Proses Kami</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Kategori</h4>
+          <ul>
+            <li><a href="#">Batik Tulis</a></li>
+            <li><a href="#">Batik Cap</a></li>
+            <li><a href="#">Kerajinan Rotan</a></li>
+            <li><a href="#">Aksesori</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Ikuti Kami</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram" class="s-icon">📷</a>
+            <a href="#" aria-label="Facebook" class="s-icon">👍</a>
+            <a href="#" aria-label="TikTok" class="s-icon">🎵</a>
+            <a href="#" aria-label="WhatsApp" class="s-icon">💬</a>
+          </div>
+          <p class="footer-tagline">
+            Ikuti kami untuk inspirasi batik terbaru setiap hari.
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NusantaraCraft. Semua hak dilindungi.</p>
+        <p>Dibuat dengan ❤️ untuk pengrajin lokal Indonesia</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
